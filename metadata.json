@@ -1,0 +1,6 @@
+{
+  "name": "Atmosphere AI",
+  "description": "Premium AI-powered weather intelligence platform featuring high-fidelity forecasts, bento widgets, and audio briefings.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

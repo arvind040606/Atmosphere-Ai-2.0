@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    
+    <!-- Premium Meta & SEO Headers -->
+    <title>Atmosphere AI — Premium Weather Intelligence Platform</title>
+    <meta name="description" content="Experience high-fidelity, premium AI-powered weather intelligence. Get live animated weather, detailed bento grid indicators, interactive Leaflet climate overlays, and smart forecasts." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://atmosphere-ai-intelligent-search.vercel.app/" />
+
+    <!-- Open Graph (Facebook/LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Atmosphere AI — Premium Weather Intelligence Platform" />
+    <meta property="og:description" content="Sleek, Apple-inspired weather forecasting featuring dynamic canvas backgrounds, bento layouts, Leaflet climate indices, and live AI meteorological briefing synthesizers." />
+    <meta property="og:image" content="https://atmosphere-ai-intelligent-search.vercel.app/assets/og_banner.png" />
+    <meta property="og:url" content="https://atmosphere-ai-intelligent-search.vercel.app" />
+    <meta property="og:site_name" content="Atmosphere AI" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Atmosphere AI — Premium Weather Intelligence Platform" />
+    <meta name="twitter:description" content="Sleek, Apple-inspired weather forecasting featuring dynamic canvas backgrounds, bento layouts, Leaflet climate indices, and live AI meteorological briefing synthesizers." />
+    <meta name="twitter:image" content="https://atmosphere-ai-intelligent-search.vercel.app/assets/og_banner.png" />
+
+    <!-- Structured Data (JSON-LD) for Google Rich Snippets -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Atmosphere AI",
+        "description": "Premium meteorological intelligence dashboard utilizing full-stack Gemini AI summaries, live tracking overlays, and speech briefing synthesis.",
+        "applicationCategory": "WeatherApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires HTML5 Canvas and JavaScript",
+        "author": {
+          "@type": "Person",
+          "name": "Arvind"
+        }
+      }
+    </script>
+
+    <!-- Google Fonts Imports -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- CesiumJS from CDN -->
+    <link href="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+    <script src="https://cesium.com/downloads/cesiumjs/releases/1.115/Build/Cesium/Cesium.js"></script>
+  </head>
+  <body class="bg-slate-100 dark:bg-slate-950 text-slate-800 dark:text-slate-100 min-h-screen font-sans antialiased transition-colors duration-500 selection:bg-blue-500/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atmosphere-ai-intelligent-search.vercel.app/sitemap.xml
